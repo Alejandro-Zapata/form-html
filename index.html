@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>¡Hola! </h1>
+        <h1>Cuéntanos de ti.</h1>
+        
+        <form id="ficha">
+
+        
+            <label for="nombre">Nombre</label>
+            <input type="text" id="name" placeholder="Ingresa tu Nombre Completo" required>
+
+            <label for="">Correo</label>
+            <input type="email" name="email" id="email" placeholder="ejemplo@mail.com" required>
+
+            <label for="grado">Grado</label>
+            <select name="grado" id="grado" required>
+                <option value="#">--Selecciona--</option>
+                <option value="4">4°</option>
+                <option value="5">5°</option>
+                <option value="6">6°</option>
+            </select>
+
+
+            <fieldset class="likes">
+                <legend>¿Qué te gusta?</legend>
+
+                <label><input type="checkbox" name="gusta" value="programar" id="">Programar</label>
+                <label><input type="checkbox" name="gusta" value="jugar" id="">Jugar</label>
+                <label><input type="checkbox" name="gusta" value="dibujar" id="">Dibujar</label>
+                <label><input type="checkbox" name="gusta" value="estudiar" id="">Estudiar</label>
+            </fieldset>
+
+            <label for="">Mensaje (Opcional)</label>
+            <textarea name="mensaje" id="mensaje" placeholder="Algo que quieras decir..."  rows="4"></textarea>
+
+            <button type="button" id="enviar" onclick="formulario()">Enviar</button>
+
+            <div id="respuesta" class="respueta" aria-live="polite"></div>
+        </form>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="algoritmo.js"></script>
+    </body>
+
+</html>

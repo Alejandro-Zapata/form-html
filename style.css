@@ -1,0 +1,96 @@
+:root {
+    --color-primary: #8658ae;
+    --color-secondary: #4f5165;
+    --color-background: #eae5f5;
+    --color-dark: #333843;
+    --color-text: #333843;
+    --color-accent: #e7eaf4;
+    --font-primary: 'Georgia', 'Times New Roman', Times, serif;
+}
+
+body {
+    font-family: var(--font-primary);
+    text-align: center;
+    background-color: var(--color-dark);
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 20px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: var(--color-background);
+    border-radius: 15px;
+    text-align: center;
+    margin: 1rem;
+    padding: 2rem;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 1.5rem;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+input, select, textarea, button {
+    width: 80%;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-accent);
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(1.5px);
+}
+
+.likes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.likes input {
+    accent-color: var(--color-primary);
+}
+
+.likes label {
+    padding: 0.5rem 1rem;
+    background-color: #f2f2f2;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color
+}
